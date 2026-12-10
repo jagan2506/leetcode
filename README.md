@@ -8,6 +8,7 @@
 | [0189-rotate-array](https://github.com/jagan2506/leetcode/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/jagan2506/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/jagan2506/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0905-sort-array-by-parity](https://github.com/jagan2506/leetcode/tree/master/0905-sort-array-by-parity) |
 | [1004-max-consecutive-ones-iii](https://github.com/jagan2506/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/jagan2506/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
@@ -34,6 +35,7 @@
 | [0088-merge-sorted-array](https://github.com/jagan2506/leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/jagan2506/leetcode/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/jagan2506/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0905-sort-array-by-parity](https://github.com/jagan2506/leetcode/tree/master/0905-sort-array-by-parity) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -50,6 +52,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/jagan2506/leetcode/tree/master/0088-merge-sorted-array) |
+| [0905-sort-array-by-parity](https://github.com/jagan2506/leetcode/tree/master/0905-sort-array-by-parity) |
 ## Math
 |  |
 | ------- |
