@@ -68,4 +68,8 @@
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/jagan2506/leetcode/tree/master/0189-rotate-array) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/jagan2506/leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
