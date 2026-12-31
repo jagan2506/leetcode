@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/jagan2506/leetcode/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/jagan2506/leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/jagan2506/leetcode/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/jagan2506/leetcode/tree/master/0209-minimum-size-subarray-sum) |
@@ -43,6 +44,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/jagan2506/leetcode/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/jagan2506/leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/jagan2506/leetcode/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/jagan2506/leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -86,4 +88,16 @@
 | [0610-triangle-judgement](https://github.com/jagan2506/leetcode/tree/master/0610-triangle-judgement) |
 | [0619-biggest-single-number](https://github.com/jagan2506/leetcode/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/jagan2506/leetcode/tree/master/0620-not-boring-movies) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/jagan2506/leetcode/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/jagan2506/leetcode/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/jagan2506/leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
